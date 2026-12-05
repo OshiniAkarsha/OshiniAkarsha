@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,50:1e3a8a,100:2563eb&height=220&section=header&text=Oshini%20Akaarsha&fontSize=48&fontColor=ffffff&fontAlignY=36&desc=Data%20Science%20Undergraduate&descSize=18&descAlignY=57&animation=fadeIn" width="100%" alt="Oshini Akaarsha - Data Science Undergraduate" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,50:1e3a8a,100:2563eb&height=220&section=header&text=Oshini%20Akarsha&fontSize=48&fontColor=ffffff&fontAlignY=36&desc=Data%20Science%20Undergraduate&descSize=18&descAlignY=57&animation=fadeIn" width="100%" alt="Oshini Akaarsha - Data Science Undergraduate" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=900&color=2563EB&center=true&vCenter=true&width=600&lines=Hi+there+%F0%9F%91%8B+I'm+Oshini;Exploring+data+and+discovering+patterns;Learning+Python+and+numerical+computing;Curious+about+AI+and+Machine+Learning" alt="Typing introduction" />
 
